@@ -1,0 +1,356 @@
+{
+ "_meta": {
+  "created": "2026-12-14",
+  "lat_convention": "negative = South",
+  "arc_lon_note": "lon_on_arc values computed with src/arc.py fallback radius 43.96 deg; published points sit 8-36 km off that fallback arc",
+  "km_per_deg_lat_along_arc": {
+   "35S": 162,
+   "38S": 190
+  }
+ },
+ "P_DSTG": {
+  "lat": -37.41,
+  "lon": 89.51,
+  "lat_mode": -37.74,
+  "lon_mode_on_arc": 88.95,
+  "lat_pctl": {
+   "0.025": -39.4,
+   "0.05": -39.04,
+   "0.1": -38.77,
+   "0.25": -38.18,
+   "0.5": -37.41,
+   "0.75": -36.3,
+   "0.9": -35.41,
+   "0.95": -34.94,
+   "0.975": -34.53
+  },
+  "band_mass": {
+   "-42..-41": 0.0006,
+   "-41..-40": 0.0034,
+   "-40..-39": 0.0507,
+   "-39..-38": 0.2495,
+   "-38..-37": 0.309,
+   "-37..-36": 0.196,
+   "-36..-35": 0.1433,
+   "-35..-34": 0.0419,
+   "-34..-33": 0.0025,
+   "-33..-32": 0.0002,
+   "-32..-31": 0.0002
+  },
+  "pdf_table": [
+   [
+    -39.947,
+    0.00509
+   ],
+   [
+    -39.909,
+    0.00642
+   ],
+   [
+    -39.853,
+    0.00798
+   ],
+   [
+    -39.2,
+    0.08116
+   ],
+   [
+    -39.144,
+    0.09184
+   ],
+   [
+    -39.107,
+    0.10319
+   ],
+   [
+    -39.051,
+    0.11521
+   ],
+   [
+    -38.995,
+    0.12766
+   ],
+   [
+    -38.509,
+    0.2647
+   ],
+   [
+    -38.453,
+    0.27649
+   ],
+   [
+    -38.397,
+    0.28739
+   ],
+   [
+    -37.856,
+    0.34567
+   ],
+   [
+    -37.8,
+    0.34723
+   ],
+   [
+    -37.744,
+    0.3479
+   ],
+   [
+    -37.706,
+    0.34745
+   ],
+   [
+    -37.65,
+    0.34612
+   ],
+   [
+    -37.258,
+    0.28227
+   ],
+   [
+    -37.202,
+    0.26915
+   ],
+   [
+    -37.146,
+    0.25602
+   ],
+   [
+    -36.754,
+    0.18683
+   ],
+   [
+    -36.698,
+    0.18506
+   ],
+   [
+    -36.642,
+    0.18483
+   ],
+   [
+    -36.605,
+    0.18595
+   ],
+   [
+    -36.306,
+    0.19818
+   ],
+   [
+    -36.25,
+    0.19885
+   ],
+   [
+    -36.194,
+    0.19863
+   ],
+   [
+    -36.157,
+    0.19751
+   ],
+   [
+    -35.242,
+    0.12477
+   ],
+   [
+    -35.205,
+    0.11721
+   ],
+   [
+    -35.148,
+    0.1092
+   ],
+   [
+    -34.252,
+    0.01242
+   ],
+   [
+    -34.196,
+    0.01109
+   ],
+   [
+    -34.159,
+    0.00976
+   ],
+   [
+    -34.103,
+    0.00864
+   ],
+   [
+    -34.047,
+    0.00775
+   ],
+   [
+    -33.655,
+    0.00264
+   ],
+   [
+    -33.543,
+    0.00175
+   ],
+   [
+    -33.058,
+    0.00041
+   ],
+   [
+    -33.001,
+    0.00019
+   ]
+  ],
+  "pdf_units": "density per degree latitude, normalised to 1 (trapezoid)",
+  "what_it_is": "DSTG particle-filter pdf of aircraft latitude at 00:19 on the 7th arc, BTO+BFO, before descent kernel and before any search result; ATSB Fig.55 (Nov 2015) is the same 1-D pdf. Paper: 'latitude is a nonlinear function of the position around the BTO arc so these pdfs are distorted slightly'.",
+  "descent_kernel": "book Sec.10.5: uniform disc r=15 NM + Gaussian sd 30 NM beyond (2015); FPR 2016 reduced width to ~25 NM either side, 99% of DSTG results within 25 NM (FPR p.23)",
+  "sources": [
+   "Davey, Gordon, Holland, Rutten, Williams (2016) Bayesian Methods in the Search for MH370, SpringerBriefs, DOI 10.1007/978-981-10-0379-0, Ch.10 Fig.10.3 (lower panel, p.90), https://link.springer.com/book/10.1007/978-981-10-0379-0 ; local copy ../mh370_search_theory_1213/lead46_detection/raw/bayes_book.pdf sha256 37554ca5f0c0ef14fddb825748d9f9dc9059a26563f783a3e4dfafcd0ced91b2",
+   "ATSB AE-2014-054 The Operational Search for MH370, 3 Oct 2017, https://www.atsb.gov.au/sites/default/files/media/5773565/operational-search-for-mh370_final_3oct2017.pdf ; local refs/raw/search_facts/operational_search_3oct2017.txt p.87-88 (Fig.55-56)"
+  ],
+  "status": "VERIFIED (curve read exactly from the PDF vector paths of Fig.10.3, not pixel digitising; no tabulated values exist in the book)"
+ },
+ "P_DSTG_ATSB_90pct_2015": {
+  "lat_range": [
+   -39.3,
+   -36.0
+  ],
+  "what_it_is": "ATSB indicative search area prioritised on the DSTG pdf (green 90% outline in Dec 2015 report Fig.1/9 is a figure only)",
+  "sources": [
+   "ATSB AE-2014-054 MH370 First Principles Review, 20 Dec 2016, https://www.atsb.gov.au/sites/default/files/media/5772107/ae2014054_final-first-principles-report.pdf ; local refs/raw/search_facts/fpr_dec2016.txt p.7",
+   "ATSB Definition of Underwater Search Areas update 3 Dec 2015, p.4, p.11, p.23 (refs/raw/search_facts/search_areas_3dec2015.txt)"
+  ],
+  "status": "VERIFIED (bounds); pdf shape inside is figure-only"
+ },
+ "P_FPR_2016": {
+  "lat_range": [
+   -36.0,
+   -32.5
+  ],
+  "lat_range_summary_text": [
+   -36.0,
+   -33.0
+  ],
+  "area_km2": 25000,
+  "within_km_of_arc": 46,
+  "shape": "not published numerically; residual heatmap Fig.58 (opsearch) / Fig.13-14 (FPR) are images. Code as uniform 32.5-36S unless digitised.",
+  "basis": "DSTG pdf reweighted to favour CMH/LNAV modes (flight crew advice), masked by searched area at >95% confidence, multiplied with CSIRO drift (FPR p.15-16, p.23)",
+  "sources": [
+   "ATSB AE-2014-054 MH370 First Principles Review, 20 Dec 2016, https://www.atsb.gov.au/sites/default/files/media/5772107/ae2014054_final-first-principles-report.pdf ; local refs/raw/search_facts/fpr_dec2016.txt p.3 ('approximately 33S to 36S', within ~25 NM) and p.23 Conclusion 3 ('between latitudes 32.5S and 36S')",
+   "ATSB AE-2014-054 The Operational Search for MH370, 3 Oct 2017, https://www.atsb.gov.au/sites/default/files/media/5773565/operational-search-for-mh370_final_3oct2017.pdf ; local refs/raw/search_facts/operational_search_3oct2017.txt p.89-90 (Fig.57-58)"
+  ],
+  "status": "VERIFIED"
+ },
+ "P_CSIRO_2016": {
+  "lat": -35.0,
+  "lat_sd_deg": 0.5,
+  "lat_range": [
+   -36.0,
+   -32.0
+  ],
+  "basis": "CSIRO drift: surface-search nulls, no WA debris, flaperon July 2015, African arrivals from Dec 2015; 'near' implies +/-0.5 deg (footnote)",
+  "sources": [
+   "Griffin, Oke, Jones (2016) The search for MH370 and ocean surface drift, CSIRO EP167888, 8 Dec 2016, p.25 (local ../mh370_debris_forensics_1213/lead41_absence/data_raw/prior_art/mh370_ocean_driftv29.pdf)",
+   "ATSB AE-2014-054 MH370 First Principles Review, 20 Dec 2016, https://www.atsb.gov.au/sites/default/files/media/5772107/ae2014054_final-first-principles-report.pdf ; local refs/raw/search_facts/fpr_dec2016.txt p.18 footnote 4"
+  ],
+  "status": "VERIFIED"
+ },
+ "P_CSIRO_2017": {
+  "lat": -35.6,
+  "lon": 92.8,
+  "sd_km_along": null,
+  "note": "Drift Part III (16 Aug 2017), conditional on Pleiades 23 Mar 2014 objects being MH370 debris. 'Further possible yet lower likelihood ... within about 50 km and parallel to the east of the 7th arc.' Part II (21 Apr 2017) re-confirmed 'near 35S'. Point lies ~36 km outside the fallback arc.",
+  "sources": [
+   "ATSB AE-2014-054 The Operational Search for MH370, 3 Oct 2017, https://www.atsb.gov.au/sites/default/files/media/5773565/operational-search-for-mh370_final_3oct2017.pdf ; local refs/raw/search_facts/operational_search_3oct2017.txt PDF p.122 (printed p.113) and p.123"
+  ],
+  "status": "VERIFIED (via ATSB summary; CSIRO Part III PDF not re-fetched, ATSB/CSIRO sites returned 403/timeouts)"
+ },
+ "P_IG": {
+  "lat": -37.71,
+  "lon": 88.75,
+  "sd_km_along": 50,
+  "note": "Independent Group statement 10 Sep 2014 (8-page report), quoted: 'Our most probable end point is located at 37.71S 88.75E'. No uncertainty published. This is the only end point issued under the IG name found. Later IG-member work (2016: Iannello near 31.5S; Godfrey 31.5-34.9S; 2020 UGIB 34.23S) is by named members, not an IG statement; see P_Iann and P_UGIB_2020.",
+  "alt_if_lead_prefers_latest_IG_consensus": "P_UGIB_2020",
+  "sources": [
+   "Malaysiakini 30 Sep 2014 https://malaysiakini.com/news/276126 (verbatim quote)",
+   "Jeff Wise 11 Sep 2014 https://jeffwise.net/?p=3369 (dates the IG report, no coordinates in text)"
+  ],
+  "status": "SECONDARY (original IG PDF not retrieved)"
+ },
+ "P_UGIB_2020": {
+  "lat": -34.2342,
+  "lon": 93.7875,
+  "sd_km_along": 35.6,
+  "sd_km_across": 30.2,
+  "note": "Iannello, Ulich, Godfrey, Banks, 'Search Recommendation for MH370's Debris Field', 1 Feb 2020. LEP at 00:19:29 = 7th arc x E93.7875 (due-south LNAV path). '1-sigma uncertainty along the 7th arc is 19.2 NM, and 16.3 NM normal'; 98% area = +/-2.3 sigma. Priority areas A1 91x74 NM (6,719 NM2), A2 +/-33 NM due-south glide (22,000 km2), A3 140 NM circle (~166,000 km2).",
+  "sources": [
+   "https://mh370.radiantphysics.com/2020/02/01/search-recommendation-for-mh370s-debris-field/",
+   "AirlineRatings 1 Feb 2020 https://www.airlineratings.com/news/new-search-areas-mh370-world-experts/"
+  ],
+  "status": "VERIFIED (blog page read; Dropbox PDF not fetched)"
+ },
+ "P_Iann": {
+  "lat": -34.2342,
+  "lon": 93.7875,
+  "sd_km_along": 50,
+  "published_sd_km_along": 35.6,
+  "note": "Iannello's own current end point = the UGIB 2020 LEP (he is lead author); reaffirmed 11 Feb 2023 ('A High Priority Area to Search for MH370': LEP S34.2342 E93.7875; unscanned ~30.5 km2 patch centred S34.53 E93.84). Earlier: 25 Jun 2016 path crossing the 7th arc 'near 31.5S' (no uncertainty). No 2017-2019 point near 34.2-34.3S found under his name before the 2020 paper.",
+  "history": [
+   {
+    "date": "2016-06-25",
+    "lat": -31.5,
+    "lon": null,
+    "src": "https://www.duncansteel.com/archives/2676",
+    "status": "VERIFIED"
+   },
+   {
+    "date": "2020-02-01",
+    "lat": -34.2342,
+    "lon": 93.7875,
+    "sd_km_along": 35.6,
+    "status": "VERIFIED"
+   },
+   {
+    "date": "2023-02-11",
+    "lat": -34.53,
+    "lon": 93.84,
+    "what": "high-priority unscanned patch, not a new LEP",
+    "src": "https://mh370.radiantphysics.com/?p=1598",
+    "status": "VERIFIED"
+   }
+  ],
+  "sources": [
+   "https://mh370.radiantphysics.com/2020/02/01/search-recommendation-for-mh370s-debris-field/",
+   "https://mh370.radiantphysics.com/?p=1598"
+  ],
+  "status": "VERIFIED"
+ },
+ "CTX_Godfrey_WSPR": {
+  "lat": -33.177,
+  "lon": 95.3,
+  "sd_km_along": null,
+  "note": "Godfrey 2021-2022 WSPR/GDTAAA point; ATSB/GA 2022 data review re-examined sonar within 40 NM of it and found nothing likely missed. Context only.",
+  "sources": [
+   "AirlineRatings https://www.airlineratings.com/news/mh370-probable-location-found-revolutionary-tracking/",
+   "ATSB MH370 Data Review 2022 https://atsb.gov.au/sites/default/files/2024-02/mh370-data-review-2022-final-report-v2.pdf (not fetched)"
+  ],
+  "status": "SECONDARY"
+ },
+ "CTX_Godfrey_2016": {
+  "lat_range": [
+   -34.9,
+   -31.5
+  ],
+  "note": "Godfrey 10 Jul 2016 fuel/autopilot analysis; recommended 31.5-35.0S +/-10 NM",
+  "sources": [
+   "https://www.duncansteel.com/archives/2695"
+  ],
+  "status": "VERIFIED"
+ },
+ "CTX_OceanInfinity_2025_26": {
+  "area_km2": 15000,
+  "lat": null,
+  "lon": null,
+  "note": "Malaysia-OI no-find-no-fee contract 25 Mar 2025, 'new 15,000 sq km area' southern Indian Ocean; coordinates NOT officially published. AAIB (Mar 2026): ~7,571 km2 surveyed in 28 days (25-28 Mar 2025; 31 Dec 2025-23 Jan 2026), nothing found. Search resumed 6 Dec 2026 (55-60 days, Armada 86-05). Fan AIS tracking (mh370-caption.net) only; a '35.7S 93E' centre seen in a search summary is UNVERIFIED.",
+  "sources": [
+   "The Star 8 Mar 2026 https://www.thestar.com.my/news/nation/2026/03/08/search-for-mh370-covers-7571-sq-km-but-wreckage-remains-elusive",
+   "gCaptain https://gcaptain.com/ocean-infinity-resumes-search-for-missing-malaysia-airlines-flight-mh370/",
+   "https://www.mh370-caption.net/index.php/2025-armada-78-06-path/"
+  ],
+  "status": "SECONDARY (area size, dates); UNVERIFIED (location)"
+ }
+}

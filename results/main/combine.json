@@ -1,0 +1,93 @@
+{
+ "tag": "main",
+ "sd_km": 25.0,
+ "draws": 4000,
+ "n_cells": 6652,
+ "n_searched": 4315,
+ "g_source": "frozen slope prior",
+ "P_search_success_prior_median": 0.4847866893541227,
+ "residual_in_searched_median": 0.6763857007026672,
+ "top100_DSTG_lat_range": [
+  -38.175,
+  -37.425
+ ],
+ "top100_DSTG_top1": [
+  -37.875,
+  88.625
+ ],
+ "top100_DSTG_find_prob": 0.04533603116757379,
+ "P_search_success_DSTG": 0.5331903171537615,
+ "top100_IG_lat_range": [
+  -38.025,
+  -37.575
+ ],
+ "top100_IG_top1": [
+  -37.825,
+  88.825
+ ],
+ "top100_IG_find_prob": 0.1844395479830874,
+ "P_search_success_IG": 0.5704557691619925,
+ "top100_Iann_lat_range": [
+  -34.675,
+  -34.025
+ ],
+ "top100_Iann_top1": [
+  -34.275,
+  93.625
+ ],
+ "top100_Iann_find_prob": 0.11516911446485922,
+ "P_search_success_Iann": 0.3761170753183849,
+ "top100_ours_lat_range": [
+  -37.075,
+  -34.275
+ ],
+ "top100_ours_top1": [
+  -34.475,
+  93.325
+ ],
+ "top100_ours_find_prob": 0.019600054840067847,
+ "P_search_success_ours": 0.47639581597189923,
+ "top100_flat_lat_range": [
+  -39.675,
+  -32.775
+ ],
+ "top100_flat_top1": [
+  -39.475,
+  85.425
+ ],
+ "top100_flat_find_prob": 0.01551955443743818,
+ "P_search_success_flat": 0.4424898611580096,
+ "n_robust": 0,
+ "verdict_rank": "re-pass ranking is prior-dependent",
+ "top100_area_km2": 2450.7643011838086,
+ "top100_find_prob": 0.04290512194205877,
+ "same_area_best_unimaged_find_prob": 0.04837805038545124,
+ "unimaged_cells_in_domain": 2337,
+ "jaccard_top100_DSTG_vs_mixture": 0.5503875968992248,
+ "jaccard_top100_IG_vs_mixture": 0.8518518518518519,
+ "jaccard_top100_Iann_vs_mixture": 0.030927835051546393,
+ "jaccard_top100_ours_vs_mixture": 0.005025125628140704,
+ "jaccard_top100_flat_vs_mixture": 0.06951871657754011,
+ "C1": {
+  "k50": {
+   "pred": 0.03489904574855324,
+   "emp": 0.037,
+   "ci90": [
+    0.0285,
+    0.042
+   ],
+   "ok": true
+  },
+  "k200": {
+   "pred": 0.12122132008023831,
+   "emp": 0.1235,
+   "ci90": [
+    0.1095,
+    0.1335
+   ],
+   "ok": true
+  },
+  "PASS": true
+ },
+ "C5_jaccard_top50_shuffled_terrain": 0.9230769230769231
+}

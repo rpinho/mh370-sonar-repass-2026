@@ -1,0 +1,10 @@
+README.md is repo science markdown: plain claims with numbers and links; one first-person line only.
+- "The question: ..." opening <- bermuda-triangle-shipping-2026 README ("The question: per ship that sails through it, ...")
+- "This is unrefereed candidate work done by AI agents, checked by a blind referee. It is not a search recommendation and names no location
+  for the aircraft." <- mh370-debris-forensics-2026 README (released), verbatim
+- "What we found" / "Reproduce" / "Credit" structure; "`FREEZE.md` fixed the tests ... deviations are listed in `FREEZE_AMENDMENTS.md`"
+  <- mh370-debris-forensics-2026 and alien_vasco_1213 READMEs
+- "Third-party reports are not redistributed" <- mh370-debris-forensics-2026 README, verbatim
+- "AI agents (Claude) did the analysis; I directed it." <- ham_flares_1212 / bermuda README Credits line
+- "Code: MIT. Text, tables and figures: CC-BY-4.0." <- mh370-debris-forensics-2026 README, verbatim
+- Everything else: numbers and claims from RESULT.md / results/*.json after referee R1; no idioms, no invented stakes, no hype.

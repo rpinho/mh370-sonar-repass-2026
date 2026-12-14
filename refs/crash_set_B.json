@@ -1,0 +1,267 @@
+{
+  "meta": {
+    "file": "refs/crash_set_B.json",
+    "built": "2026-12-14",
+    "worker": "fact-extraction worker B (Claude subagent), lane mh370_repass_1214",
+    "conventions": "Each numeric field has a matching entry in 'flags' (VERIFIED = read in the primary report text; DERIVED = arithmetic on VERIFIED numbers, method in notes; SECONDARY = press/agency statement not in the final report; UNVERIFIED = not found in any primary source read). null = not stated in the primary report. Page refs: 'p.N' = printed page number; 'pdf N' = PDF page index. Mirror copies of the official reports are flagged in sources[].host_note.",
+    "raw_dir": "refs/raw/crash_B/ (untrusted downloads; text extracted with pypdf under python -I in a scratch venv)"
+  },
+  "accidents": [
+    {
+      "id": "JT610",
+      "name": "Lion Air 610, PK-LQP, 29 Oct 2018, Java Sea off Tanjung Karawang",
+      "type": "Boeing 737-8 (MAX)",
+      "mass_t": 63.5,
+      "impact_speed_kt": null,
+      "impact_speed_note": "Not stated in the final report. Overspeed clacker heard at 23:31:51 (3 s before DFDR end), so speed > Vmo (340 KIAS for the type; Vmo value is type knowledge, not from the report). Press estimates 520-550 kt from ADS-B are SECONDARY and conflate ground and vertical speed.",
+      "vs_fpm": 10000,
+      "vs_note": "Report: rate of descent 'more than 10,000 feet/minute' at 23:31:46, 8 s before DFDR end. Lower bound only.",
+      "attitude": null,
+      "inflight_breakup": false,
+      "depth_m": 32,
+      "field_len_m": 200,
+      "field_wid_m": 140,
+      "n_fields": 1,
+      "n_pieces": null,
+      "largest_pieces": [
+        {"name": "parts of left and right engines, both main landing gears, empennage parts, door parts, wing parts (listed, no dimensions)", "dims_m": null}
+      ],
+      "counts_by_size": [],
+      "fraction_recovered_by_weight": null,
+      "found_by": "ROV with underwater camera + side scan sonar + 4 ULB locators (search team with Basarnas); floating debris first found by a tugboat crew. The airframe 8.8 kHz low-frequency ULB was not detected.",
+      "sensor_freq_khz": null,
+      "sensor_altitude_m": null,
+      "sensor_swath_m": null,
+      "sensor_res_m": null,
+      "terrain": "Java Sea floor, shallow shelf; no seabed description in the report.",
+      "detection_comment": "Field found 370 m from the last ADS-B position.",
+      "flags": {
+        "type": "VERIFIED", "mass_t": "DERIVED (actual TOW 63,974 kg, planned landing weight 62,000 kg; ~12 min flight)",
+        "vs_fpm": "VERIFIED (lower bound)", "depth_m": "SECONDARY (Basarnas via press: 30-35 m; navy object at 32 m)",
+        "field_len_m": "VERIFIED", "field_wid_m": "VERIFIED", "n_fields": "VERIFIED (single 'area')",
+        "found_by": "VERIFIED"
+      },
+      "sources": [
+        {"doc": "KNKT Final Report KNKT.18.10.35.04, Boeing 737-8 (MAX) PK-LQP (2019)", "url": "https://www.baaa-acro.com/sites/default/files/2019-10/PK-LQP_0.pdf", "host_note": "Mirror of the KNKT PDF (official knkt.go.id URL returned 404 / 403). Cover and 322 pages match the KNKT final report.", "local": "refs/raw/crash_B/jt610_mirror_baaa.pdf",
+         "refs": {"field 200x140 m, sensors": "s.1.12, p.85-86 (pdf 87-88)", "ROD > 10,000 fpm, overspeed clacker": "s.1.1, p.27 (pdf 29)", "TOW 63,974 kg": "s.1.6.x weight, p.92 (pdf 94)", "8.8 kHz ULB not detected": "s.1.15, p.87 (pdf 89)"}},
+        {"doc": "Press (Basarnas depth 30-35 m; navy 32 m)", "url": "https://wlos.com/news/nation-world/update-crews-believe-they-found-planes-wreckage-100-feet-underwater", "host_note": "SECONDARY"}
+      ]
+    },
+    {
+      "id": "ET409",
+      "name": "Ethiopian Airlines 409, ET-ANB, 25 Jan 2010, Mediterranean off Beirut",
+      "type": "Boeing 737-8AS (737-800)",
+      "mass_t": 70.0,
+      "impact_speed_kt": 407.5,
+      "impact_speed_note": "Last DFDR record (00:41:28, 1,291 ft): 407.5 kt, pitch 32.2 deg nose down, left bank 61.5 deg, 3.75 g, both engines ~93.6% N1. Impact ~2 s later.",
+      "vs_fpm": 38000,
+      "vs_note": "DERIVED: 5,110 ft at 00:41:22 to 1,291 ft at 00:41:28 = 3,819 ft in 6 s = ~38,000 fpm (consistent with 407.5 kt x sin 32 deg ~ 21,900 fpm along-path minimum; the 6-s average is steeper because pitch was up to 63 deg nose down earlier). Report gives max nose-down pitch 63.1 deg.",
+      "attitude": "32.2 deg nose down, 61.5 deg left bank at last record",
+      "inflight_breakup": false,
+      "depth_m": 45,
+      "field_len_m": 300,
+      "field_wid_m": 100,
+      "n_fields": 1,
+      "n_pieces": 97,
+      "n_pieces_note": "97 = floating debris pieces recovered and recorded by the Lebanese Navy as of 4 Feb 2010 (surface items, incl. some not from the aircraft). Seabed piece count not stated; Odyssey Explorer survey identified 63 points (human-remains retrieval targets).",
+      "largest_pieces": [
+        {"name": "tail section: horizontal + vertical stabilizer and aft fuselage forward to door 2L (single piece, lifted by USNS Grapple)", "dims_m": null, "dims_note": "Not stated. Type-geometry estimate (UNVERIFIED): stabilizer span ~14.4 m less ~1 m missing each end (~12.4 m), fuselage diameter 3.76 m."},
+        {"name": "horizontal stabilizer (centre section + both surfaces, ~1 m missing from each end)", "dims_m": null},
+        {"name": "trailing edge flap portion; forward fuselage/cockpit window frame portions (ROV video)", "dims_m": null}
+      ],
+      "counts_by_size": [],
+      "fraction_recovered_by_weight": 0.08,
+      "fraction_note": "'About 8%' recovered during the initial recovery operations (to 19 Feb 2010). No later total given.",
+      "found_by": "ULB: BEA team located the 37.5 kHz pinger in the area first calculated from radar; Ocean Alert took underwater pictures; Navy divers. Earlier USS Ramage (sonar adjusted to 37.5 kHz) reported a signal 14 km W at 1,400 m depth, and Ocean Alert sonar showed shapes 'not consistent with the geology' there: a false lead.",
+      "sensor_freq_khz": 37.5,
+      "sensor_altitude_m": null,
+      "sensor_swath_m": null,
+      "sensor_res_m": null,
+      "terrain": "Not described at the site; report notes a lack of precise seabed data in Lebanese waters.",
+      "detection_comment": "False sonar contact at 1,400 m depth 10 km from the true site (report Attachment IV); main field found by ULB, not by imaging.",
+      "flags": {
+        "type": "VERIFIED", "mass_t": "DERIVED (TOW 70,443 kg; ~4 min flight, fuel burn < 0.5 t)",
+        "impact_speed_kt": "VERIFIED (last recorded, 2 s before impact)", "vs_fpm": "DERIVED", "depth_m": "VERIFIED",
+        "field_len_m": "VERIFIED", "field_wid_m": "VERIFIED", "n_pieces": "VERIFIED (floating only)", "fraction_recovered_by_weight": "VERIFIED (initial phase)",
+        "sensor_freq_khz": "VERIFIED (ULB frequency, not imaging sonar)"
+      },
+      "sources": [
+        {"doc": "Lebanese Republic, Ministry of Public Works and Transport, Investigation Report on the accident to Ethiopian Airlines ET 409, B737-800 ET-ANB, 25 Jan 2010 (2012)", "url": "https://bea.aero/fileadmin/documents/docspa/2010/et-b100125.en/pdf/et-b100125.en_06.pdf", "host_note": "Hosted by BEA (France). Ethiopia disputed the report's conclusions, not the wreckage facts used here.", "local": "refs/raw/crash_B/et409_lebanon.pdf",
+         "refs": {"field 300x100 m, depth 45 m, 8%, largest pieces": "s.1.12.1, p.37", "97 floating pieces": "s.1.12.2, p.38", "ROV observations": "s.1.12.3, p.40", "last DFDR 407.5 kt, 32.2 deg": "s.1.1, p.25", "max values, 63.1 deg": "synopsis, p.17", "TOW 70,443 kg": "s.1.6.3, p.31", "location by ULB, 1,400 m false lead": "s.1.18.1, p.54; Appendix chronology p.113-114"}}
+      ]
+    },
+    {
+      "id": "KD574",
+      "name": "Adam Air 574, PK-KKW, 1 Jan 2007, Makassar Strait",
+      "type": "Boeing 737-4Q8 (737-400)",
+      "mass_t": 52.1,
+      "impact_speed_kt": null,
+      "impact_speed_note": "DFDR max ~490 kcas just before end of data (~9,000 ft); Mach 0.926 max; impact speed not stated (> Vd 400 kcas at end of record).",
+      "vs_fpm": 20070,
+      "vs_note": "Average 35,008 -> 9,920 ft in 75 s = 20,070 fpm; max recorded 53,760 fpm; 24,576 fpm average over the last segment (06:59:01-06:59:12).",
+      "attitude": "steep; 'very high speed and steep impact angle' (no numeric value)",
+      "inflight_breakup": "partial/possible",
+      "inflight_breakup_note": "Report: 'significant aerodynamic structural failure' at Mach 0.926 when load reversed +3.5 g to -2.8 g (~20 s before end of record). Elevator/stabilizer parts floated ashore.",
+      "depth_m": 2000,
+      "depth_note": "ULB 1 at 2,000 m, ULB 2 at 1,900 m, 1.4 km apart.",
+      "field_len_m": 500,
+      "field_wid_m": 400,
+      "n_fields": 2,
+      "n_fields_note": "Report gives one area '400 m by 500 m, between the two ULBs', yet the ULBs are 1.4 km apart and recovery began in 'the south debris or wreckage field', implying at least two fields. Treat n_fields as 1-2 and extent as uncertain.",
+      "n_pieces": null,
+      "largest_pieces": [
+        {"name": "outboard section of right elevator (floated ashore)", "dims_m": null},
+        {"name": "left elevator, spoiler panel, elevator tabs (floated ashore)", "dims_m": null}
+      ],
+      "counts_by_size": [],
+      "fraction_recovered_by_weight": null,
+      "fraction_note": "Only recorders and 'other significant items' recovered from the seabed; ROV manipulators limited to 25 kg and ~0.3 x 0.4 m objects.",
+      "found_by": "USNS Mary Sears located both ULBs (towed pinger locator; Mary Sears had to pass within 500 m to detect); Baruna Jaya IV colour sonar (24 kHz, to 4,000 m) and multibeam (to 1,000 m, ~1 m resolution at 100 m depth) used in search; recovery survey by Phoenix ROV Remora 6000 with sonar ~100 m horizontal range, beam ~50 m wide at 100 m, cameras ~10 m visual range.",
+      "sensor_freq_khz": 24,
+      "sensor_altitude_m": null,
+      "sensor_swath_m": 100,
+      "sensor_res_m": 1.0,
+      "sensor_note": "sensor_res_m = multibeam resolution quoted at 100 m depth, not at the 2,000 m site; swath = ROV sonar horizontal range. Neither is a deep-tow SSS spec.",
+      "terrain": "Not described.",
+      "detection_comment": "'highly fragmented' wreckage; field small 'due to the steep impact angle'; fuselage likely burst by internal pressure wave at impact (report's interpretation).",
+      "flags": {
+        "type": "VERIFIED", "mass_t": "VERIFIED (DFDR weight at time of accident 114,900 lb = 52,118 kg)", "vs_fpm": "VERIFIED (average)", "depth_m": "VERIFIED",
+        "field_len_m": "VERIFIED (but inconsistent with ULB spacing)", "field_wid_m": "VERIFIED", "n_fields": "DERIVED/ambiguous",
+        "sensor_freq_khz": "VERIFIED", "sensor_res_m": "VERIFIED (context differs)", "sensor_swath_m": "VERIFIED (ROV sonar range)"
+      },
+      "sources": [
+        {"doc": "NTSC (KNKT) Aircraft Accident Investigation Report KNKT/07.01/08.01.36, Boeing 737-4Q8 PK-KKW (2008)", "url": "https://asn.flightsafety.org/reports/2007/20070101_B734_PK-KKW.pdf", "host_note": "Mirror (Aviation Safety Network). ATSB-hosted copy https://www.atsb.gov.au/sites/default/files/2025-07/20070101_B734_PK-KKW.pdf timed out.", "local": "refs/raw/crash_B/kd574_mirror_asn.pdf",
+         "refs": {"weight 52,118 kg": "s.1.6.4, pdf 24", "ULB depths 2,000/1,900 m, 1.4 km apart": "s.1.11, p.19 (pdf 29)", "descent rates, 490 kcas, structural failure": "s.1.11.1, p.22-23 (pdf 32-33)", "field 400x500 m, fragmentation": "s.1.12, p.29 (pdf 39)", "Mary Sears 500 m, 24 kHz, multibeam 1 m": "s.1.15.1, p.29-31 (pdf 39-41)", "ROV Remora 6000 specs, south field": "s.1.15.1, p.32-33 (pdf 42-43)"}}
+      ]
+    },
+    {
+      "id": "SJ182",
+      "name": "Sriwijaya Air 182, PK-CLC, 9 Jan 2021, Java Sea off Kepulauan Seribu",
+      "type": "Boeing 737-524 (737-500)",
+      "mass_t": 45.6,
+      "impact_speed_kt": null,
+      "impact_speed_note": "Not stated. CVR: sound similar to an overspeed warning at 07:40:20 (8 s before FDR end), so speed > Vmo (340 KIAS for the type; type knowledge).",
+      "vs_fpm": 28000,
+      "vs_note": "DERIVED: highest altitude 10,700 ft at 07:40:05, FDR end at 07:40:28 with last position in the vicinity of the accident site -> ~10,700 ft in 23 s = ~27,900 fpm average.",
+      "attitude": "pitch > 10 deg nose down at 07:40:10, left roll > 45 deg (later values not given in text)",
+      "inflight_breakup": false,
+      "depth_m": 16,
+      "field_len_m": 110,
+      "field_wid_m": 80,
+      "n_fields": 1,
+      "n_pieces": null,
+      "largest_pieces": [],
+      "counts_by_size": [],
+      "fraction_recovered_by_weight": null,
+      "found_by": "Wreckage found on the seabed on 10 Jan 2021 (day after); report shows a multibeam echosounder scan (Fig. 18); recorders located via detached ULBs (FDR ULB 35 m from CSMU). CVR CSMU recovered 30 Mar 2021.",
+      "sensor_freq_khz": null,
+      "sensor_altitude_m": null,
+      "sensor_swath_m": null,
+      "sensor_res_m": null,
+      "terrain": "Not described (shallow Java Sea shelf, 16 m).",
+      "detection_comment": "Field centred ~80 m SE of the last ADS-B position.",
+      "flags": {
+        "type": "VERIFIED", "mass_t": "DERIVED (TOW 101,088 lb = 45.85 t; ~4 min flight)", "vs_fpm": "DERIVED", "depth_m": "VERIFIED",
+        "field_len_m": "VERIFIED", "field_wid_m": "VERIFIED", "n_fields": "VERIFIED (single area)", "found_by": "VERIFIED (multibeam named only as figure caption)"
+      },
+      "sources": [
+        {"doc": "KNKT Final Report KNKT.21.01.01.04, Boeing 737-500 PK-CLC (Nov 2022)", "url": "https://knkt.go.id/Repo/Files/Laporan/Penerbangan/2021/KNKT.21.01.01.04-Final-Report.pdf", "host_note": "Official KNKT URL (downloaded 2026-12-14).", "local": "refs/raw/crash_B/sj182_knkt.pdf",
+         "refs": {"field 80x110 m, depth 16 m": "s.1.12, p.40 (pdf 57)", "multibeam figure, ULB positions": "s.1.12, p.41 (pdf 58)", "10,700 ft, pitch > 10 deg nose down, FDR end": "s.1.1, p.3 (pdf 20)", "weights": "s.1.6.3, pdf 25-26", "overspeed sound": "s.1.11.2 CVR excerpt, pdf 56"}}
+      ]
+    },
+    {
+      "id": "SR111",
+      "name": "Swissair 111, HB-IWF, 2 Sep 1998, Atlantic off Peggy's Cove, Nova Scotia",
+      "type": "McDonnell Douglas MD-11",
+      "mass_t": 228,
+      "impact_speed_kt": 300,
+      "impact_speed_note": "Airspeed indicator dial impact marks = 300 kt.",
+      "vs_fpm": 10400,
+      "vs_note": "DERIVED: 300 kt x sin(20 deg) x 101.3 fpm/kt = ~10,400 fpm (assumes flight path ~ pitch; report gives attitude, not flight-path angle). Report: 'relatively steep water entry'.",
+      "attitude": "about 20 deg nose down; standby attitude indicator 110 deg right bank, structural damage > 60 deg right bank; longitudinal impact forces at least 350 g",
+      "inflight_breakup": false,
+      "inflight_breakup_note": "Aircraft intact at water entry (in-flight fire, not breakup).",
+      "depth_m": 55,
+      "field_len_m": 125,
+      "field_wid_m": 95,
+      "n_fields": 1,
+      "n_fields_note": "Report: 'irregularly shaped, single debris field'; no major piece outside it. STI 47 gives main field 125 m (E-W) x 50 m (N-S); TSB chronology gives ~70 x 30 m early in the response. Secondary dredge area east of main area; tertiary area bedrock.",
+      "n_pieces": 2000000,
+      "n_pieces_note": "'more than 2 million pieces' recovered (STI); dredging alone yielded an estimated additional 1 million pieces.",
+      "largest_pieces": [
+        {"name": "no single large piece described; aft rudders 'relatively intact'; large torsion-box piece of left stabilizer inboard aft end (dims not given)", "dims_m": null},
+        {"name": "rear spar pieces > ~1.2 m (4 ft): left wing 4, right wing 7; front spar: none large", "dims_m": [1.2, null]},
+        {"name": "rib/bulkhead pieces > ~1.2 m: left wing 1, right wing 4", "dims_m": [1.2, null]}
+      ],
+      "counts_by_size": [
+        {"min_m": 1.2, "n": 16, "scope": "wing rear-spar + wing rib/bulkhead pieces only (lower bound for whole aircraft; the layout covered only pieces > ~4 ft)"}
+      ],
+      "counts_note": "Wire segments mostly 0.1-1.0 m. Late ROV phase retrieved only debris > 0.3 m because the dredge draghead screen rejected > 0.3 m items.",
+      "fraction_recovered_by_weight": 0.98,
+      "fraction_note": "126,554 kg aircraft material = ~98% of structural weight, plus 18,144 kg cargo. By phase: initial 6,804-9,072 kg; heavy lift ~68,040 kg; scallop dragger ~34,020 kg (1,839 tows); ROV ~2,268 kg; suction dredge ~12,701 kg (8,500 m3 dredged, main area to 1.5 m depth). Progress: 27% by 21 Oct 1998, 85% by 21 Dec 1998.",
+      "found_by": "ULB: submarine HMCS Okanagan homed in on the recorder ULBs (5 Sep 1998); then shipborne imaging, divers, ROV video. Site survey: Canadian Seabed Research laser line scan + side-scan sonar over ~1 nm2, lines 10 m apart, SSS 50 m range per side, 100% SSS coverage; also dynamically focused multibeam SSS at high tow speed + high-resolution multibeam bathymetry (DTM). USN laser line scan could not survey effectively at that depth.",
+      "sensor_freq_khz": null,
+      "sensor_altitude_m": null,
+      "sensor_swath_m": 100,
+      "sensor_res_m": null,
+      "terrain": "Irregular topography, rock outcrops and cobble; loose glacial silt, sand and gravel over clay; area to the east predominantly bedrock.",
+      "detection_comment": "STI: rock outcrops and cobble 'caused aircraft debris to blend into its surroundings' on conventional sonar; weather (swell > ~2 m) and turbidity degraded towed-sensor altitude and image resolution.",
+      "flags": {
+        "type": "VERIFIED", "mass_t": "DERIVED (crew reported '230 tonnes' = current aircraft weight at 01:21:20, ~10 min before impact; fuel dump not underway at impact, any dumped amount unknown)",
+        "impact_speed_kt": "VERIFIED", "vs_fpm": "DERIVED", "depth_m": "VERIFIED", "field_len_m": "VERIFIED", "field_wid_m": "VERIFIED (95 m main report; 50 m in STI 47)",
+        "n_fields": "VERIFIED", "n_pieces": "VERIFIED (estimate stated by TSB)", "counts_by_size": "VERIFIED (partial)", "fraction_recovered_by_weight": "VERIFIED",
+        "sensor_swath_m": "VERIFIED (2 x 50 m range)"
+      },
+      "sources": [
+        {"doc": "TSB Canada Aviation Investigation Report A98H0003, In-Flight Fire Leading to Collision with Water, Swissair 111, MD-11 HB-IWF (2003)", "url": "https://www.sust.admin.ch/inhalte/AV-berichte/1762_en.pdf", "host_note": "Copy hosted by the Swiss STSB (SUST), an official investigative body; TSB-hosted PDF returned 403.", "local": "refs/raw/crash_B/swr111_tsb_en.pdf",
+         "refs": {"depth 55 m, field centre": "s.1.1, p.3 (pdf 16)", "field 125x95 m, single field, ULB find, 126,554 kg = 98%": "s.1.12.1.1, p.77 (pdf 90)", "recovery phases by weight": "s.1.12.1.2, p.78-79 (pdf 91-92)", "wire segments 10-100 cm": "s.1.12.3.1, p.80 (pdf 93)", "300 kt, 20 deg nose down, bank": "s.1.12.6 p.97 (pdf 110) and s.1.12.12 p.103 (pdf 116)", "350 g": "s.1.13.3, p.104 (pdf 117)", "230 t": "s.1.1, p.2 (pdf 15)", "fuel dump not underway at impact": "s.1.6.14.3, pdf 68"}},
+        {"doc": "TSB A98H0003 Supporting Technical Information (STI) web pages", "url": "https://www.bst.gc.ca/eng/rapports-reports/aviation/1998/a98h0003/dit-sti/dit-sti-47.html", "host_note": "Official TSB (bst.gc.ca host served; tsb.gc.ca 403 to WebFetch).", "local": "refs/raw/crash_B/swr111_sti_47.html (search & recovery), swr111_sti_43.html (2 million pieces), swr111_sti_42.html (wing/empennage layout >4 ft)",
+         "refs": {"SSS/LLS survey, terrain blending, 125x50 m, 0.3 m rule, dredge": "dit-sti-47 (Phases II-VI)", "> 2 million pieces": "dit-sti-43", "rear spar 4 L / 7 R; ribs 1 L / 4 R; > ~4 ft": "dit-sti-42 (wing and empennage layout)"}},
+        {"doc": "TSB Swissair 111 Abbreviated Investigation Chronology", "url": "https://www.bst.gc.ca/eng/medias-media/fiches-facts/A98H0003/chronology_a98h0003.html", "host_note": "Official TSB", "local": "refs/raw/crash_B/swr111_chronology.html",
+         "refs": {"~2 million pieces; dredge +1 million; 70x30 m early estimate; 27%/85%/88%/98% progress": "entries 1998-09 to 1999-12-15"}}
+      ]
+    },
+    {
+      "id": "MI185",
+      "name": "SilkAir 185, 9V-TRF, 19 Dec 1997, Musi River near Palembang (RIVER, not sea)",
+      "type": "Boeing 737-36N (737-300)",
+      "mass_t": 49.5,
+      "impact_speed_kt": null,
+      "impact_speed_note": "Not measured (FDR/CVR stopped earlier). Report's flutter analysis of the radar-derived descent puts the aircraft at ~570 KEAS near 5,000 ft and ~600 KEAS near 3,000 ft (model estimate, not a measured impact speed).",
+      "vs_fpm": null,
+      "attitude": "'relatively steep angle' (inferred by the report from the small impact area)",
+      "inflight_breakup": "partial",
+      "inflight_breakup_note": "Outer horizontal stabilizers, elevators and rudder sections separated in flight; found on land up to ~4 km east.",
+      "depth_m": 8,
+      "depth_note": "River ~700 m wide, ~8 m deep; wreckage penetrated and was buried in bottom mud; dredged to 5 m below the clay surface.",
+      "field_len_m": 80,
+      "field_wid_m": 60,
+      "n_fields": 2,
+      "n_fields_note": "Main river field 60 x 80 m plus a land scatter of empennage parts 0.7-4 km east.",
+      "n_pieces": null,
+      "largest_pieces": [
+        {"name": "wing panel (largest piece from the river)", "dims_m": [2.0]},
+        {"name": "right horizontal stabilizer, two major pieces (tip to stab. station 249 and inboard), on land", "dims_m": null},
+        {"name": "left elevator, tip to elevator station 195, on land", "dims_m": null}
+      ],
+      "counts_by_size": [],
+      "fraction_recovered_by_weight": 0.73,
+      "fraction_note": "About 73% of aircraft empty weight; Appendix D box contents total 22,150 kg. ~85% by weight of both engines.",
+      "found_by": "Visual/surface search; divers searching by touch; clam-shell dredge. A sonar picture documented the buried debris distribution (Fig. 6.c).",
+      "sensor_freq_khz": null,
+      "sensor_altitude_m": null,
+      "sensor_swath_m": null,
+      "sensor_res_m": null,
+      "terrain": "River mud/clay bottom, poor visibility, strong tidal current; debris buried.",
+      "detection_comment": "Use only as a fragmentation datum (largest river piece ~2 m, 73% by weight); burial in mud makes it a poor analogue for seabed detection.",
+      "flags": {
+        "type": "VERIFIED", "mass_t": "DERIVED (TOW 51,856 kg; ~36 min flight; burn not stated)", "depth_m": "VERIFIED", "field_len_m": "VERIFIED", "field_wid_m": "VERIFIED",
+        "largest_pieces": "VERIFIED (wing panel ~2 m)", "fraction_recovered_by_weight": "VERIFIED", "impact_speed_kt": "UNVERIFIED (model estimate only)"
+      },
+      "sources": [
+        {"doc": "NTSC Indonesia Aircraft Accident Report, SilkAir Flight MI 185, Boeing B737-300 9V-TRF, Musi River, Palembang (Dec 2000)", "url": "https://asn.flightsafety.org/reports/1997/19971219_B733_9V-TRF.pdf", "host_note": "Mirror (Aviation Safety Network) of the NTSC report.", "local": "refs/raw/crash_B/mi185_mirror_asn.pdf",
+         "refs": {"60x80 m, 8 m deep, 700 m wide": "s.1.12, p.7 (pdf 20)", "73%, land parts up to 4 km": "s.1.12, p.8 (pdf 21)", "largest piece wing panel ~2 m": "s.1.12.1.1, p.9 (pdf 22)", "engines 85%": "s.1.12.2, p.13 (pdf 26)", "570/600 KEAS flutter": "s.1.16.5, pdf 34", "sonar picture, steep angle": "s.2.2, p.28-29 (pdf 41-42)", "box weights 22,150 kg": "Appendix D, pdf 97", "TOW 51,856 kg": "s.1.6.3"}}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this, please cite it as below."
+title: "MH370: sonar detection probability from the wrecks the 2014-17 search found, fragmentation, and a re-pass ranking of searched cells (2026)"
+abstract: >-
+  Pre-registered analysis of how well the 2014-17 MH370 seabed search detected wreck-like targets and which already-searched 0.05-degree
+  cells along the 7th arc have the highest expected re-pass yield. The search found four wrecks (two historic, two fishing vessels) against
+  about 1.1 expected from a judgement-heavy loss base-rate model, giving a detection probability of 0.82 (90% 0.46-0.98) for wreck-like
+  targets, consistent with ATSB confidence ratings; with the two historic wrecks alone the result is denominator-limited. Twelve
+  water-impact accident reports do not calibrate a fragmentation-to-detection model (one usable size distribution). The re-pass ranking is
+  prior-dependent: no cell is in the top 100 under more than three of five end-point priors. Unrefereed by humans; checked by a blind AI
+  referee; not a search recommendation. The analysis was carried out by AI agents (Claude) under pre-registered freeze and controls-first rules.
+authors:
+  - family-names: Pinho
+    given-names: Ricardo
+    orcid: "https://orcid.org/0009-0006-2744-2599"
+license: [MIT, CC-BY-4.0]
+date-released: 2026-12-14
+keywords: [MH370, sonar, probability of detection, search theory, shipwrecks, pre-registration]

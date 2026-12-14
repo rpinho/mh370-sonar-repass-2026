@@ -1,0 +1,751 @@
+{
+ "meta": {
+  "extracted": "2026-12-14",
+  "page_convention": "OPS main body pdf = printed + 9; appendices cited by pdf page",
+  "sources": {
+   "OPS": "https://www.atsb.gov.au/media/5773565/operational-search-for-mh370_final_3oct2017.pdf",
+   "FPR": "https://www.atsb.gov.au/media/5772107/ae2014054_final-first-principles-report.pdf",
+   "FS15": "https://www.atsb.gov.au/media/5318162/MH370_SonarContact_FactSheet_july.pdf",
+   "SA14": "https://www.atsb.gov.au/media/5243942/ae-2014-054_mh370_-_definition_of_underwater_search_areas_18aug2014.pdf",
+   "WAM322": "https://safety4sea.com/wp-content/uploads/2018/05/Western-Australia-Museum-Maritime-archaeological-analysis-of-two-historic-shipwrecks-located-during-the-MH370-aircraft-search-2018_05.pdf",
+   "DSTG": "https://library.oapen.org/handle/20.500.12657/27976",
+   "ARC": "https://services1.arcgis.com/wfNKYeHsOyaFyPw3/ArcGIS/rest/services/7thArc_SingleLine/FeatureServer/0",
+   "AAIB2026_news": "https://www.malaymail.com/news/malaysia/2026/03/08/new-mh370-search-in-southern-indian-ocean-yields-no-clues-says-transport-ministry/211805",
+   "OI2018": "https://oceaninfinity.com/conclusion-of-current-search-for-malaysian-airlines-flight-mh370/",
+   "KONGSBERG2018": "https://www.kongsberg.com/news/stories/2018/1/search-flight-mh370-continues/",
+   "GCAPTAIN2015": "https://gcaptain.com/shipwreck-found-in-search-for-missing-mh370-aircraft"
+  }
+ },
+ "wrecks": {
+  "count_total": {
+   "value": 4,
+   "source": "OPS exec summary pdf 4; OPS p.90 (pdf 99); WAM322 p.7",
+   "status": "VERIFIED"
+  },
+  "count_historic": {
+   "value": 2,
+   "source": "WAM322 p.7",
+   "status": "VERIFIED"
+  },
+  "list": [
+   {
+    "id": "IOS-001",
+    "atsb": "Shipwreck #1",
+    "type": "wooden (iron-fastened) 19th-C coal-laden sailing ship",
+    "lat": -37.67166666666667,
+    "lon": 89.38472222222222,
+    "lat_dms": "37°40'18\"S",
+    "lon_dms": "89°23'05\"E",
+    "depth_m": 3900,
+    "depth_m_alt_fugro": 3800,
+    "found_by": "Fugro Equator deep-tow 75 kHz SSS",
+    "date": "2015-05-19 per WAM (ATSB announced 2015-05-13, SECONDARY)",
+    "nm_east_of_arc": 12,
+    "site_extent_m": [
+     460,
+     630
+    ],
+    "main_concentration_m": [
+     350,
+     250
+    ],
+    "ops_debris_field_m": [
+     300,
+     250
+    ],
+    "coal_extent_m": [
+     340,
+     270
+    ],
+    "largest_item_m": 6,
+    "followup": "AUV 410 kHz SSS 100 m range + ~10 m altitude photos; ProSAS SAS 2016-03-19 at 1300 m range",
+    "source": "WAM322 pp.8-9,21-27; OPS p.89 (pdf 98); Fugro Vol7 pdf 236-239; Phoenix pdf 282",
+    "status": "VERIFIED"
+   },
+   {
+    "id": "IOS-002",
+    "atsb": "Shipwreck #2 (contacts HH0009, HH0009A)",
+    "type": "iron two-decked sailing ship 1860-1890s, 1000-1500 t, LOA 75 m",
+    "lat": -37.89111111111111,
+    "lon": 88.98722222222223,
+    "lat_dms": "37°53'28\"S",
+    "lon_dms": "88°59'14\"E",
+    "depth_m": 3732,
+    "found_by": "deep tow SSS (Fugro Vol7); AUV at 30 m altitude (Havila Harmony); ROV 2016-11-19",
+    "date": "2015-12-19",
+    "coal_extent_m": [
+     700,
+     350
+    ],
+    "km_from_IOS001": 36,
+    "source": "WAM322 pp.33-37; Fugro Vol7 pdf 239-240",
+    "status": "VERIFIED"
+   },
+   {
+    "id": "Shipwreck #3",
+    "type": "recent steel fishing vessel, intact with nets",
+    "date": "2016-03 (WAM)",
+    "lat": null,
+    "lon": null,
+    "depth_m": null,
+    "source": "Fugro Vol7 pdf 241; WAM322 p.7",
+    "status": "VERIFIED",
+    "position_status": "UNVERIFIED"
+   },
+   {
+    "id": "Shipwreck #4",
+    "type": "small wooden fishing vessel, bow damage",
+    "date": "2016-10 (WAM)",
+    "lat": null,
+    "lon": null,
+    "depth_m": null,
+    "source": "Fugro Vol7 pdf 242; WAM322 p.7",
+    "status": "VERIFIED",
+    "position_status": "UNVERIFIED"
+   }
+  ],
+  "other_manmade": [
+   {
+    "value": "200 L drum detected by deep-tow SSS at 690 m and 1100 m range; ROV photographed",
+    "source": "Fugro Vol7 pdf 243-244",
+    "status": "VERIFIED"
+   },
+   {
+    "value": "ROV targets incl. shipwrecks, a pile of wire rope, a 55 gallon drum",
+    "source": "Phoenix App E pdf 287",
+    "status": "VERIFIED"
+   }
+  ],
+  "oi_2018_wrecks": {
+   "value": "none reported",
+   "source": "OI2018",
+   "status": "SECONDARY"
+  },
+  "oi_2025_26_wrecks": {
+   "value": "none reported",
+   "source": "AAIB2026_news",
+   "status": "SECONDARY"
+  }
+ },
+ "contacts": {
+  "level3": {
+   "value": 618,
+   "source": "OPS p.90 (pdf 99)",
+   "status": "VERIFIED"
+  },
+  "level2": {
+   "value": 41,
+   "source": "OPS p.90",
+   "status": "VERIFIED"
+  },
+  "level1": {
+   "value": 2,
+   "source": "OPS p.90",
+   "status": "VERIFIED"
+  },
+  "total": {
+   "value": 661,
+   "source": "OPS exec summary pdf 4",
+   "status": "VERIFIED"
+  },
+  "level1_identities": {
+   "value": [
+    "IOS-001 wooden shipwreck",
+    "scattered rock field"
+   ],
+   "source": "OPS p.90; FS15 p.4",
+   "status": "VERIFIED"
+  },
+  "investigated_eliminated": {
+   "value": 82,
+   "source": "OPS p.90",
+   "status": "VERIFIED"
+  },
+  "investigated_split": {
+   "value": {
+    "AUV": 43,
+    "AUV_with_towfish_included": 2,
+    "ROV": 39
+   },
+   "source": "OPS Fig 66 legend p.91 (pdf 100)",
+   "status": "VERIFIED"
+  },
+  "rov_dives_phoenix": {
+   "value": 33,
+   "source": "Phoenix App E pdf 287",
+   "status": "VERIFIED"
+  },
+  "fpr_dec2016": {
+   "value": {
+    "level3": 605,
+    "level2": 39,
+    "level1": 2,
+    "investigated": 74
+   },
+   "source": "FPR p.11",
+   "status": "VERIFIED"
+  },
+  "fs_jul2015": {
+   "value": {
+    "level3": ">400",
+    "level2": ">20",
+    "level1": 2
+   },
+   "source": "FS15 pp.1,3,4",
+   "status": "VERIFIED"
+  },
+  "fugro_picks_fig4_4": {
+   "value": {
+    "Discovery DT": [
+     1405,
+     326,
+     135
+    ],
+    "Equator DT": [
+     817,
+     180,
+     60
+    ],
+    "Supporter AUV": [
+     145,
+     54,
+     15
+    ],
+    "Harmony AUV": [
+     155,
+     27,
+     9
+    ],
+    "Equator AUV": [
+     104,
+     28,
+     6
+    ],
+    "columns": [
+     "SSS picked",
+     "reports to ATSB",
+     "picked by both reviewers"
+    ],
+    "totals": [
+     2626,
+     615,
+     225
+    ]
+   },
+   "source": "OPS App D Fig 4.4 pdf 235",
+   "status": "VERIFIED"
+  },
+  "ga_backscatter_areas_of_interest": {
+   "value": {
+    "navigation_features": 53,
+    "response_uncertainty": 42,
+    "potential_targets": 608
+   },
+   "source": "OPS Table 20 p.52 (pdf 61)",
+   "status": "VERIFIED"
+  }
+ },
+ "sensors": {
+  "deeptow_sss": {
+   "systems": "EdgeTech DT-1/DT-2 (Discovery), Spero (Equator); EdgeTech chirp 75/410 kHz; EM2040 200 kHz nadir MBES",
+   "search_freq_khz": {
+    "value": 75,
+    "source": "OPS p.58 (pdf 67)",
+    "status": "VERIFIED"
+   },
+   "validated_swath_m": {
+    "value": 2000,
+    "source": "OPS p.58",
+    "status": "VERIFIED"
+   },
+   "collected_swath_m": {
+    "value": 2200,
+    "source": "OPS p.58",
+    "status": "VERIFIED"
+   },
+   "line_spacing_m": {
+    "value": 1700,
+    "source": "OPS p.59; Fugro pdf 224 (earlier 2000/1800; 1600 if USBL dropout)",
+    "status": "VERIFIED"
+   },
+   "speed_kn": {
+    "value": [
+     2.5,
+     3.0
+    ],
+    "source": "OPS p.58",
+    "status": "VERIFIED"
+   },
+   "detection_spec": {
+    "value": "2 m^3 object reliably to 1000 m range",
+    "source": "OPS pp.54,61",
+    "status": "VERIFIED"
+   },
+   "altitude_m": {
+    "value": "mostly <200; tested 125-200; terrain-avoidance holiday if >300",
+    "source": "OPS pp.86,89",
+    "status": "VERIFIED"
+   },
+   "resolution_along_across": {
+    "value": null,
+    "source": "not published by ATSB",
+    "status": "UNVERIFIED"
+   },
+   "area_km2": {
+    "value": 103211.5,
+    "source": "Fugro Table 3.7 pdf 227 (Equator 51389.6, Discovery 51821.9)",
+    "status": "VERIFIED"
+   },
+   "fugro_virgin_sss_km2": {
+    "value": 104033,
+    "source": "Fugro pdf 225",
+    "status": "VERIFIED"
+   }
+  },
+  "sas_prosas": {
+   "system": "SLH PS-60 ProSAS, 60 kHz, 6000 m rated",
+   "resolution_m": {
+    "value": 0.1,
+    "source": "OPS p.59 (pdf 68)",
+    "status": "VERIFIED"
+   },
+   "swath_m": {
+    "value": 2000,
+    "source": "OPS p.59",
+    "status": "VERIFIED"
+   },
+   "speed_kn": {
+    "value": 1.8,
+    "source": "OPS p.59",
+    "status": "VERIFIED"
+   },
+   "go_phoenix": {
+    "value": {
+     "dates": "2014-10-06 to 2015-06-19",
+     "area": "Underwater Search Area 1, 32.8-35S, ~14000 km2"
+    },
+    "source": "OPS pp.64-66,71; FPR p.7 says 32.8-34.5S",
+    "status": "VERIFIED"
+   },
+   "dhj101": {
+    "value": {
+     "dates": "2016-02-25 to ~2016-08",
+     "range_scale_m": 1100,
+     "upgrade": "added array panel",
+     "lost": "2016-03-21"
+    },
+    "source": "OPS p.74 fn26; Phoenix pdf 279,281-282",
+    "status": "VERIFIED"
+   },
+   "area_km2_derived": {
+    "value": 16769,
+    "source": "121502-104033-700 (Fugro pdf 225)",
+    "status": "DERIVED"
+   }
+  },
+  "auv_fugro": {
+   "system": "Kongsberg HUGIN 1000 Echo Surveyor VII, 4500 m rated; EdgeTech 2400 75/410 kHz; EM2040; NEO 11 MP camera",
+   "speed_kn": {
+    "value": 3.6,
+    "source": "OPS p.59",
+    "status": "VERIFIED"
+   },
+   "validated_swath_m": {
+    "value": 2000,
+    "source": "OPS p.59",
+    "status": "VERIFIED"
+   },
+   "investigation_altitude_m": {
+    "value": [
+     35,
+     50
+    ],
+    "source": "FS15 p.4",
+    "status": "VERIFIED"
+   },
+   "photo_altitude_m": {
+    "value": [
+     8,
+     10
+    ],
+    "source": "FS15 p.4",
+    "status": "VERIFIED"
+   },
+   "campaigns": {
+    "value": {
+     "Fugro Supporter": "2015-01-04 to 2015-05-17",
+     "Havila Harmony": "2015-11-23 to 2016-03-26",
+     "Fugro Equator": "2016-10-22 to 2017-01-23"
+    },
+    "source": "Fugro pdf 215, 220",
+    "status": "VERIFIED"
+   },
+   "supporter_harmony_km2": {
+    "value": 700,
+    "source": "Fugro pdf 225",
+    "status": "VERIFIED"
+   },
+   "infill_filled_km2": {
+    "value": {
+     "Supporter": 368.95,
+     "Harmony": 423.98,
+     "Equator": 266.94
+    },
+    "source": "Fugro Table 4.2 pdf 234",
+    "status": "VERIFIED"
+   }
+  },
+  "oi_2018": {
+   "value": {
+    "vessel": "Seabed Constructor",
+    "auvs": "up to 8 HUGIN, 6000 m rated, ~48 h endurance",
+    "sensors": "SSS, SAS, MBES, SBP, HD camera, magnetometer",
+    "area_km2": ">112000",
+    "initial_target_km2": 25000
+   },
+   "source": "KONGSBERG2018; OI2018",
+   "status": "SECONDARY",
+   "specs_status": "UNVERIFIED"
+  },
+  "oi_2025_26": {
+   "value": {
+    "target_km2": 15000,
+    "phase1": "2025-03-25..28",
+    "phase2": "2025-12-31..2026-01-23",
+    "operational_days": 28,
+    "area_km2": 7571
+   },
+   "source": "AAIB2026_news",
+   "status": "SECONDARY"
+  }
+ },
+ "detection": {
+  "confidence_by_class": {
+   "value": {
+    "shadow_offtrack_equipment_terrain_gaps": 0.0,
+    "LPD_range": [
+     0.5,
+     0.9
+    ],
+    "LPD_nominal": 0.7,
+    "good_coverage": ">0.95"
+   },
+   "source": "OPS p.95 (pdf 104)",
+   "status": "VERIFIED"
+  },
+  "fig73_area_stats_pct": {
+   "value": {
+    "red_ISA": [
+     98.7,
+     1.1,
+     0.2
+    ],
+    "orange_north": [
+     91.5,
+     7.8,
+     0.7
+    ],
+    "yellow_far_north": [
+     97.8,
+     1.1,
+     1.1
+    ],
+    "purple_outer": [
+     97.9,
+     1.5,
+     0.6
+    ],
+    "combined": [
+     97.4,
+     2.1,
+     0.5
+    ],
+    "columns": [
+     "high conf >95%",
+     "lower conf ~70%",
+     "gaps 0%"
+    ]
+   },
+   "source": "OPS Fig 73 p.96 (pdf 105)",
+   "status": "VERIFIED"
+  },
+  "implied_overall_pod": {
+   "value": 0.94,
+   "source": "0.974*0.95+0.021*0.70",
+   "status": "DERIVED"
+  },
+  "single_pass_dt_coverage": {
+   "value": 0.98,
+   "source": "OPS p.86 (FPR p.12: 0.97)",
+   "status": "VERIFIED"
+  },
+  "lpd_share_dt": {
+   "value": 0.02,
+   "source": "OPS p.87",
+   "status": "VERIFIED"
+  },
+  "lpd_searched_twice": {
+   "value": 0.48,
+   "source": "OPS pp.88,95 (FPR: 0.35)",
+   "status": "VERIFIED"
+  },
+  "remaining_holidays_table4_1": {
+   "value": {
+    "equipment_failure": [
+     88,
+     17.1
+    ],
+    "offtracks": [
+     8,
+     19.2
+    ],
+    "shadow": [
+     5026,
+     312.94
+    ],
+    "terrain_avoidance": [
+     146,
+     218.79
+    ],
+    "LPD": [
+     7440,
+     2510.09
+    ],
+    "columns": [
+     "polygons",
+     "km2"
+    ]
+   },
+   "source": "Fugro Table 4.1 pdf 233",
+   "status": "VERIFIED"
+  },
+  "debris_field_min": {
+   "value": "at least 100x100 m, very likely >200x200 m",
+   "source": "OPS p.83 (pdf 92)",
+   "status": "VERIFIED"
+  },
+  "shipwreck_nadir_test": {
+   "value": "200x200 m low-lying field detectable in SSS nadir up to 200 m altitude, benign seafloor",
+   "source": "OPS p.89 (pdf 98)",
+   "status": "VERIFIED"
+  },
+  "fpr_confidence": {
+   "value": ">95% over ~120000 km2 covering >85% of highest-probability paths",
+   "source": "OPS p.80; FPR p.23",
+   "status": "VERIFIED"
+  },
+  "fpr_isa_lpd_gap_km2": {
+   "value": {
+    "LPD": 606.7,
+    "gaps": 119.29,
+    "LPD_pct": 0.98,
+    "gaps_pct": 0.19
+   },
+   "source": "FPR p.13",
+   "status": "VERIFIED"
+  },
+  "dstg_pod": {
+   "value": "AF447 SSS POD modelled 0.9; MH370 miss 'highly unlikely'",
+   "source": "DSTG ch.11 p.102",
+   "status": "VERIFIED"
+  },
+  "total_sss_sas_km2": {
+   "value": 121502,
+   "source": "Fugro pdf 225",
+   "status": "VERIFIED"
+  }
+ },
+ "arc7": {
+  "reference": "ATSB 7th arc at 40,000 ft (layer caption; OPS p.65 fn25)",
+  "points_31_41S": [
+   {
+    "lat": -31.1963,
+    "lon": 97.2194
+   },
+   {
+    "lat": -31.6832,
+    "lon": 96.7468
+   },
+   {
+    "lat": -32.1637,
+    "lon": 96.2629
+   },
+   {
+    "lat": -32.6376,
+    "lon": 95.7675
+   },
+   {
+    "lat": -33.1046,
+    "lon": 95.2607
+   },
+   {
+    "lat": -33.5646,
+    "lon": 94.7424
+   },
+   {
+    "lat": -34.0174,
+    "lon": 94.2124
+   },
+   {
+    "lat": -34.4627,
+    "lon": 93.6707
+   },
+   {
+    "lat": -34.9005,
+    "lon": 93.1172
+   },
+   {
+    "lat": -35.3304,
+    "lon": 92.552
+   },
+   {
+    "lat": -35.7524,
+    "lon": 91.975
+   },
+   {
+    "lat": -36.1661,
+    "lon": 91.3861
+   },
+   {
+    "lat": -36.5714,
+    "lon": 90.7854
+   },
+   {
+    "lat": -36.968,
+    "lon": 90.1728
+   },
+   {
+    "lat": -37.3558,
+    "lon": 89.5484
+   },
+   {
+    "lat": -37.7346,
+    "lon": 88.9123
+   },
+   {
+    "lat": -38.1041,
+    "lon": 88.2644
+   },
+   {
+    "lat": -38.4641,
+    "lon": 87.6048
+   },
+   {
+    "lat": -38.8144,
+    "lon": 86.9337
+   },
+   {
+    "lat": -39.1548,
+    "lon": 86.2511
+   },
+   {
+    "lat": -39.4851,
+    "lon": 85.5572
+   },
+   {
+    "lat": -39.8051,
+    "lon": 84.852
+   },
+   {
+    "lat": -40.1145,
+    "lon": 84.1358
+   },
+   {
+    "lat": -40.4132,
+    "lon": 83.4088
+   },
+   {
+    "lat": -40.7009,
+    "lon": 82.6711
+   },
+   {
+    "lat": -40.9775,
+    "lon": 81.923
+   }
+  ],
+  "source": "ARC",
+  "status": "VERIFIED (by layer attribution 'ATSB'; org id not independently tied to ATSB)",
+  "angle_from_0N_64.5E_deg_32_40S": [
+   43.922,
+   43.966
+  ]
+ },
+ "search_areas": {
+  "aug2014_priority": {
+   "value": {
+    "km2": 60450,
+    "lat_on_arc": [
+     -32.1,
+     -27.4
+    ],
+    "width": "+30/-20 NM"
+   },
+   "source": "SA14 Table 2 p.41 (pdf 46)",
+   "status": "VERIFIED"
+  },
+  "usa1": {
+   "value": {
+    "lat": [
+     -35.0,
+     -32.8
+    ],
+    "km2": 14000
+   },
+   "source": "OPS pp.63,66",
+   "status": "VERIFIED"
+  },
+  "usa2": {
+   "value": {
+    "lat": [
+     -38.9,
+     -35.0
+    ],
+    "km2": 46000,
+    "width": "-20/+30 NM"
+   },
+   "source": "OPS pp.64,67",
+   "status": "VERIFIED"
+  },
+  "area_120k_apr2015": {
+   "value": {
+    "lat": [
+     -39.1,
+     -32.5
+    ],
+    "width": "-20/+30 NM",
+    "extended_south_jul2015": -39.5
+   },
+   "source": "OPS pp.69-71",
+   "status": "VERIFIED"
+  },
+  "dec2015_refinement": {
+   "value": {
+    "lat": [
+     -39.5,
+     -36.1
+    ],
+    "width": "+/-40 NM",
+    "pdf_coverage": "85-90%"
+   },
+   "source": "OPS p.73",
+   "status": "VERIFIED"
+  },
+  "aug2016_width": {
+   "value": "+/-25 NM",
+   "source": "OPS p.76",
+   "status": "VERIFIED"
+  },
+  "fpr_new_area": {
+   "value": {
+    "km2": 25000,
+    "lat": [
+     -36.0,
+     -32.5
+    ],
+    "width": "~25 NM"
+   },
+   "source": "FPR pp.3,23",
+   "status": "VERIFIED"
+  }
+ }
+}

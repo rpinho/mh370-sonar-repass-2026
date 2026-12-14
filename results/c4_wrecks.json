@@ -1,0 +1,27 @@
+{
+ "tau": 0.6,
+ "IOS-001": {
+  "tile": [
+   12259,
+   10045
+  ],
+  "valid_frac": 1.0,
+  "max_score_within_500m": 0.04733727810650888,
+  "tile_score_p99": 0.46153846153846134,
+  "detected_within_500m": false,
+  "n_alarms_in_tile": 3,
+  "note": "position within tile; edge effects if near tile border"
+ },
+ "IOS-002": {
+  "tile": [
+   12241,
+   10057
+  ],
+  "valid_frac": 1.0,
+  "max_score_within_500m": 0.3313609467455621,
+  "tile_score_p99": 0.4674556213017752,
+  "detected_within_500m": false,
+  "n_alarms_in_tile": 2,
+  "note": "position within tile; edge effects if near tile border"
+ }
+}

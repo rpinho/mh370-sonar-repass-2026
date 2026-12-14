@@ -1,0 +1,210 @@
+[
+  {
+    "id": "AF447",
+    "type": "Airbus A330-203 (F-GZCP)",
+    "mass_t": 205.5,
+    "mass_note": "FDR-recorded weight at the time of the event, final report sec 1.6.3, PDF p33 (printed p31). VERIFIED",
+    "impact_speed_kt": 152,
+    "impact_speed_note": "DERIVED: last recorded ground speed 107 kt and vertical speed -10,912 ft/min (= 107.7 kt vertical); vector sum ~152 kt. Final report sec 1.1, PDF p26 (printed p24). Inputs VERIFIED; sum is ours.",
+    "vs_fpm": -10912,
+    "attitude": "pitch 16.2 deg nose-up, roll 5.3 deg left, heading 270 (stalled, belly-first)",
+    "inflight_breakup": false,
+    "inflight_breakup_note": "Belly-down impact intact; very high energy on contact with water (sec 1.12.3.2, PDF p80). VERIFIED",
+    "depth_m": 3900,
+    "field_len_m": 600,
+    "field_wid_m": 200,
+    "field_note": "Main field ~600 x 200 m, axis 080/260; a ~7 m rear-left fuselage panel (11 windows) ~2 km SW, plus part of THS lower surface SW. Final report sec 1.12.3.1, PDF p79; Sea Search Ops report PDF pp45, 50, 57. VERIFIED",
+    "n_fields": 1,
+    "n_fields_note": "1 main field + 2 large outliers ~2 km SW",
+    "n_pieces": null,
+    "n_pieces_note": "Seabed count not stated. Floating-debris database ~1,000 parts (final report sec 1.12.1, PDF p66) is surface debris, not the seabed field. ~85,000 AUV photos.",
+    "largest_pieces": [
+      {"name": "rear left fuselage panel with 11 windows (outlier ~2 km SW)", "dims_m": [7.0]},
+      {"name": "engines x2, landing gear, avionics bay, forward fuselage section (raised; dims not stated)", "dims_m": null}
+    ],
+    "counts_by_size": [],
+    "found_by": "AUV side-scan: REMUS 6000 (WHOI), EdgeTech 120/410 kHz, 120 kHz at 700 m range (range per side) on 18th phase-4 mission; confirmed by AUV photos at ~10 m altitude; 410 kHz at 100 m and 50 m range for mapping",
+    "sensor_freq_khz": 120,
+    "sensor_range_m": 700,
+    "sensor_res_m": null,
+    "sensor_note": "Resolution not stated for REMUS. For comparison, phase-2 IFREMER TAS: 180 kHz, '1 pixel for 25 cm', ~1,500 m swath (Sea Search Ops PDF p30, sec C). Range cut to 400-500 m in rough terrain 'to improve resolution' (Sea Search Ops PDF p38).",
+    "dist_from_lkp_km": 12.0,
+    "dist_note": "about 6.5 NM on radial 019 from last transmitted position (final report PDF p26). VERIFIED (km conversion ours)",
+    "terrain": "Abyssal plain ~15 km wide, clay-type sediment, at 3,900 m, surrounded by rugged terrain (depths 700-4,300 m) east of the Mid-Atlantic Ridge; steep higher terrain ~27% of the phase-2 survey area. Flat terrain and good visibility helped AUV photography. Wreckage lay in an area first-phase acoustic and later searches had not found it (phases 1-3 unsuccessful).",
+    "sources": [
+      {"doc": "BEA Final Report F-GZCP, July 2012 (English), FAA-hosted copy", "url": "https://www.faa.gov/sites/faa.gov/files/f-cp090601.en_.pdf", "pages": "PDF 26, 33, 66-67, 79-80, 85-86, 165-168", "status": "VERIFIED"},
+      {"doc": "BEA, Sea Search Operations AF447 (2012)", "url": "https://bea.aero/fileadmin/uploads/tx_elyextendttnews/sea.search.ops.af447.05.11.2012.en_03.pdf", "pages": "PDF 30, 32, 38, 40, 45-58, 93-94", "status": "VERIFIED"}
+    ]
+  },
+  {
+    "id": "FSH604",
+    "type": "Boeing 737-3Q8 (SU-ZCF)",
+    "mass_t": 51.6,
+    "mass_note": "Actual takeoff mass 51,650 kg (sec 1.6.7, PDF p127); impact ~2.5 min after takeoff, so impact mass ~51.5 t (our inference). VERIFIED (takeoff mass)",
+    "impact_speed_kt": 416,
+    "impact_speed_note": "Last recorded CAS 416 kt, pitch 25.4 deg nose-down, right bank 19.3 deg, 3.96 g (sec 1.1, PDF p19). VERIFIED",
+    "vs_fpm": null,
+    "vs_note": "Not stated. Rough estimate 416 kt x sin(>=25 deg) => >= ~17,800 ft/min (our estimate, flight-path angle assumed >= pitch). UNVERIFIED",
+    "attitude": "pitch 25.4 deg nose-down, bank 19.3 deg right",
+    "inflight_breakup": false,
+    "depth_m": 1000,
+    "depth_note": "'approximately 1000 meters' (sec 1.4, PDF p24; sec 1.12, PDF p143). VERIFIED",
+    "field_len_m": 440,
+    "field_wid_m": 275,
+    "field_note": "All wreckage inside a rectangle ~275 x 440 m (corner coordinates given); multiple surveys confirmed containment (sec 1.12.2, PDF p144). VERIFIED",
+    "n_fields": 1,
+    "n_pieces": 347,
+    "n_pieces_note": "~347 entries in the Underwater Surveyed Wreckage Database (Exhibit E Att. 5, PDF pp749-759; our count of latitude values, Janus II + Ile de Batz); plus 72 recovered rows (RW, PDF pp744-748) and 55 floating rows (FW, PDF pp741-743). 330 underwater survey photos. Count is ours from the printed database. VERIFIED (database), count DERIVED",
+    "largest_pieces": [
+      {"name": "horizontal stabilizer centre-section rear beam (recovered RW15)", "dims_m": [4.95, 2.36, 1.22]},
+      {"name": "fuselage skin (surveyed)", "dims_m": [4.0, 3.0]},
+      {"name": "fuselage skin x2, skin+stringers, 'FLASH AIRLINES' panel (surveyed)", "dims_m": [4.0, 2.0]},
+      {"name": "3 m long spar; several 3x3 / 2x3 m skin and floor sections (surveyed)", "dims_m": [3.0]},
+      {"name": "section of vertical stabilizer (recovered RW34)", "dims_m": [2.36, 1.02, 1.14]},
+      {"name": "large fuselage section incl. belly skin and cargo compartment (surveyed, no dims)", "dims_m": null},
+      {"name": "two engine cores ~24 m apart; three landing gears (no dims)", "dims_m": null}
+    ],
+    "counts_by_size": [
+      {"min_m": 1, "n": 36, "note": "lower bound: only 39 of ~347 surveyed entries state a size"},
+      {"min_m": 2, "n": 22},
+      {"min_m": 3, "n": 10},
+      {"min_m": 4, "n": 5}
+    ],
+    "counts_by_size_recovered": [
+      {"min_m": 1, "n": 4, "note": "72 recovered rows, 56 with dims; selected components, biased"},
+      {"min_m": 2, "n": 2},
+      {"min_m": 3, "n": 1}
+    ],
+    "found_by": "ULB pinger (towed/directional hydrophones, then GIB GPS-buoy network to +-10 m) and ROV (Scorpio) visual grid search in 20 x 20 m squares; field mapped by ROV visual survey. No side-scan used to find it.",
+    "sensor_res_m": null,
+    "dist_from_lkp_km": null,
+    "terrain": "Not described in the report text (Exhibit E Att. 1 is a water-depth map figure only). Red Sea off Sharm el-Sheikh.",
+    "sources": [
+      {"doc": "Egyptian MCA, Final Report of the Accident Investigation, Flash Airlines 604, SU-ZCF (incl. Exhibit E Site and Wreckage Group report and databases), FSF archive copy", "url": "https://fss.aero/accident-reports/dvdfiles/EG/2004-01-03-EG.pdf", "pages": "PDF 18-19, 24, 127, 142-146, 726-759", "status": "VERIFIED"}
+    ]
+  },
+  {
+    "id": "MS804",
+    "type": "Airbus A320-232 (SU-GCC)",
+    "mass_t": 55.5,
+    "mass_note": "Weight at end of FDR recording 55,490 kg (sec 1.6.x weight and balance, PDF p225; repeated PDF p253). VERIFIED",
+    "impact_speed_kt": null,
+    "vs_fpm": null,
+    "impact_note": "FDR/CVR stopped in cruise at FL370 (BEA section in report). After that only primary radar: aircraft 'turned left and then right in descent'. No impact speed or vertical speed stated. UNVERIFIED for any number.",
+    "inflight_breakup": null,
+    "inflight_breakup_note": "Not settled: EAAID cites explosive traces; BEA dissents (cockpit fire). Treat as unknown.",
+    "depth_m": 3000,
+    "depth_note": "CSMUs recovered from 3,020 m and 2,960 m (PDF p158; sec 1.12.2, PDF p182). VERIFIED",
+    "field_len_m": 1200,
+    "field_wid_m": 525,
+    "field_note": "'Wreckage recovery priority rectangle was 1.2 km by 525m'; other parts existed outside it (sec 1.12.2, PDF p185). Upper-bound-ish extent of the main field. VERIFIED",
+    "n_fields": 1,
+    "n_pieces": 224,
+    "n_pieces_note": "Lower bound: seabed debris IDs run to at least D224 in Exhibit C (PDF pp441-462); total mapped not stated. 21 pieces recovered in 7 rounds over 4 days (PDF p185). DERIVED from IDs",
+    "largest_pieces": [
+      {"name": "aft right fuselage part with part of tail section (seen by ROV)", "dims_m": null},
+      {"name": "recovered: RH forward passenger door, fuselage part with tail number, wingtip and aileron, centre wing box rear spar frame 42, MLG side beam, turbine disk", "dims_m": null}
+    ],
+    "counts_by_size": [],
+    "found_by": "Hydrophone (ULB) search by ALSEAMAR on Laplace localized the area; DOS (John Lethbridge) towed side-scan at 30 kHz ('low accuracy') then 100 kHz to confirm; ULB signal 13 Jun 2016; ROV recovery",
+    "sensor_freq_khz": [30, 100],
+    "sensor_res_m": null,
+    "dist_from_lkp_km": null,
+    "terrain": "Not described.",
+    "sources": [
+      {"doc": "Egyptian AAID Final Report EGAI2016-01, SU-GCC, Oct 2024 (incl. BEA comments/annex)", "url": "https://bea.aero/fileadmin/user_upload/SU-GCC.pdf", "pages": "PDF 158, 180-185, 225, 441-462, 521-522 (BEA section)", "status": "VERIFIED"}
+    ]
+  },
+  {
+    "id": "IY626",
+    "type": "Airbus A310-324 (7O-ADJ)",
+    "mass_t": 119.2,
+    "mass_note": "Recorded mass at the time of the accident ~119,200 kg (sec 1.6.5, PDF p15). VERIFIED",
+    "impact_speed_kt": null,
+    "vs_fpm": null,
+    "impact_note": "Aircraft stalled at low height after a missed visual circuit and stayed stalled to impact (analysis sec 2, PDF p70); bank oscillated 37.6 R to 39.7 L, AoA 14.6-23.7 deg for ~40 s before impact; TOGA thrust. Impact speed/VS not stated in the extracted text. Low-energy relative to the others. UNVERIFIED for numbers.",
+    "inflight_breakup": false,
+    "depth_m": 1200,
+    "depth_note": "'de l'ordre de 1 200 m' (sec 1.12.1, PDF p41). VERIFIED",
+    "field_len_m": 670,
+    "field_wid_m": 420,
+    "field_note": "Seabed wreckage zone ~670 m N-S x 420 m W-E, ~281,400 m2 (sec 1.12.4, PDF p49). FDR and CVR modules 130 m apart; CVR beacon 140 m from its module. VERIFIED",
+    "n_fields": 1,
+    "n_pieces": null,
+    "n_pieces_note": "Not stated. Recovered: 25-27 computers, nose and right main landing gear, vertical fin, MLG uplock parts (sec 1.16.3, PDF p54). Floating debris over ~50 km N of impact; 27 pieces ashore in Tanzania.",
+    "largest_pieces": [
+      {"name": "vertical fin (raised 12 Sep 2009)", "dims_m": null},
+      {"name": "nose landing gear, right main landing gear", "dims_m": null}
+    ],
+    "counts_by_size": [],
+    "found_by": "Directional hydrophone ULB fixes (300 m circle), Scout USBL (75 m circle), then ROV Remora 6000 from EDT Ares visual search in zones",
+    "sensor_res_m": null,
+    "dist_from_lkp_km": null,
+    "terrain": "Seabed slope reaches 30% in places (~17 deg), ~1,200 m depth, ~6 km off the north coast of Grande Comore (sec 1.12.1, PDF p41). VERIFIED",
+    "sources": [
+      {"doc": "ANACM/Comoros commission, Rapport final 7O-ADJ (French), hosted by BEA", "url": "https://bea.aero/fileadmin/uploads/tx_elydbrapports/7O-ADJ.pdf", "pages": "PDF 10, 15, 41-45, 49, 53-54, 70, 109-110", "status": "VERIFIED"},
+      {"doc": "BEA event page listing the report", "url": "https://bea.aero/en/investigation-reports/notified-events/detail/accident-to-the-airbus-a310-registered-7o-adj-operated-by-yemenia-airways-occured-on-06-29-2009-at-sea-near-moroni-investigation-led-by-aib-comores/", "pages": "-", "status": "VERIFIED"}
+    ]
+  },
+  {
+    "id": "SA295",
+    "type": "Boeing 747-244B Combi (ZS-SAS, 'Helderberg')",
+    "mass_t": 242.9,
+    "mass_note": "'mass at the time of the accident was calculated as 242 855 kg'; fuel at impact ~24,370 kg (Part 1 sec 1.6). VERIFIED via Wikisource transcription of the 1990 Board of Inquiry report",
+    "impact_speed_kt": null,
+    "vs_fpm": null,
+    "impact_note": "No DFDR recovered; impact parameters not stated. Fire in main-deck cargo; Board found break-up followed impact. UNVERIFIED for numbers.",
+    "inflight_breakup": null,
+    "inflight_breakup_note": "Board text says break-up 'following the impact'; in-flight separation disputed elsewhere. Treat as uncertain.",
+    "depth_m": 4400,
+    "field_len_m": 900,
+    "field_wid_m": 450,
+    "field_note": "Two oblong areas (NE and SW), axes ~320 deg magnetic (current), centres ~600 m apart, perimeters ~200 m apart; NE area ~900 x 450 m (SW dims not in text); light wreckage ~2.4 km NW (Part 1 sec 1.12.1). VERIFIED (transcription)",
+    "n_fields": 2,
+    "n_pieces": null,
+    "n_pieces_note": "Not stated; 25 targets retrieved; 3,940 photos and 806 h video. NE area held stabilizers, ~70% of aft fuselage, main deck cargo door, rear pressure bulkhead, APU and tail cone; SW area held 3 engines, 4 landing gears, fragmented forward structure.",
+    "largest_pieces": [
+      {"name": "horizontal and vertical stabilizers; ~70% of aft fuselage structure; main deck cargo door; rear pressure bulkhead (no dims)", "dims_m": null},
+      {"name": "3 of 4 engines; 4 landing gear assemblies (no dims)", "dims_m": null}
+    ],
+    "counts_by_size": [],
+    "found_by": "Towed side-scan sonar from a hired vessel, search began 25 Jan 1988, field found 28 Jan 1988 (pinger search Dec 1987-2 Jan 1988 failed); ROV from Stena Workhorse for photography/recovery",
+    "sensor_res_m": null,
+    "dist_from_lkp_km": null,
+    "terrain": "Not described in Part 1.",
+    "sources": [
+      {"doc": "Report of the Board of Inquiry into the Helderberg Air Disaster (Margo, 1990), Part 1, Wikisource transcription of the scanned report on Wikimedia Commons", "url": "https://en.wikisource.org/wiki/Report_of_the_Board_of_Inquiry_into_the_Helderberg_air_disaster/Part_1", "pages": "secs 1.6, 1.12.1, 1.12.2.3", "status": "VERIFIED (transcription of primary; scan at https://commons.wikimedia.org/wiki/File:Report_of_the_Board_of_Inquiry_into_the_Helderberg_air_disaster.djvu not cross-checked)"}
+    ]
+  },
+  {
+    "id": "AI182",
+    "type": "Boeing 747-237B (VT-EFO, 'Kanishka')",
+    "mass_t": null,
+    "mass_note": "Not extracted (scanned report, no OCR). UNVERIFIED",
+    "impact_speed_kt": null,
+    "vs_fpm": null,
+    "inflight_breakup": true,
+    "inflight_breakup_note": "Bomb; break-up in flight at cruise altitude (FL310 per secondary sources; altitude not read in primary). Kirpal sec 3.2.8 describes forward fuselage broken into many pieces.",
+    "depth_m": 2040,
+    "depth_note": "'about 6700 feet' (sec 3.2.1.1, printed p71, PDF p75); wreckage between about 6,000 and 7,000 ft (sec 3.2.7.1, printed p80, PDF p84). VERIFIED (read from page image)",
+    "field_len_m": 12000,
+    "field_wid_m": null,
+    "field_note": "Sections 46/48 scatter W-E over ~6.5 NM (~12 km); forward sections 41/42/44 + wing in a dense localized area; engine area separate, one engine 0.5 NM N, No. 3 strut ~1 NM WSW (sec 3.2.7.1, printed pp80-81). VERIFIED (page image)",
+    "n_fields": 3,
+    "n_pieces": 362,
+    "n_pieces_note": "Lower bound: target numbers run to at least 362 (sec 3.2.8.1, printed p81); 'hundreds of pieces' (sec 3.2.1.5). Full target list in Appendix 1 (not read). DERIVED",
+    "largest_pieces": [
+      {"name": "fuselage section BS 1000-1460 incl. window belt and crown (Target 137)", "dims_m": [11.7], "dims_note": "DERIVED from body stations, 460 in"},
+      {"name": "fuselage section BS 510-700 incl. upper deck windows (Target 218)", "dims_m": [4.8], "dims_note": "DERIVED from body stations"},
+      {"name": "upper skin BS 360-520 with crew door (Target 192)", "dims_m": [4.1], "dims_note": "DERIVED from body stations"}
+    ],
+    "counts_by_size": [],
+    "found_by": "Towed side-scan sonar from Gardline Locator and LE Aoife (wreckage distribution and rough sizes, 'triangulation with multiple passes'); ULB-guided recorder recovery by Scarab I from Leon Thevenin; mapping by SCARAB II (CTFM sonar + video) from CCGS John Cabot on parallel lines 1,200 ft (366 m) apart, 600 ft in part of Block 3",
+    "sensor_res_m": null,
+    "dist_from_lkp_km": null,
+    "terrain": "'appeared to be a flat sea bed, without any valleys or hills' (sec 3.2.1.1). VERIFIED (page image)",
+    "sources": [
+      {"doc": "Report of the Court Investigating Accident to Air India Boeing 747 VT-EFO 'Kanishka' (Kirpal, Feb 1986), scan hosted by McMaster University AI182 project", "url": "https://airindiaflight182.humanities.mcmaster.ca/wp-content/uploads/2022/09/Air-India-Offical-Investigation-.pdf", "pages": "printed pp71-72, 78-81, 87 (PDF = printed + 4)", "status": "VERIFIED (read from page images; text layer absent)"}
+    ]
+  }
+]

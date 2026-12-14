@@ -1,0 +1,200 @@
+{
+ "grid": {
+  "dll_deg": 0.05,
+  "bbox": [
+   84.0,
+   -40.0,
+   97.0,
+   -32.0
+  ],
+  "max_abs_across_km": 60.0,
+  "n_cells": 6652,
+  "arc": {
+   "centre_lat_lon": [
+    0.0,
+    64.5
+   ],
+   "sphere_radius_km": 6371.0,
+   "radius_deg": 43.940983932844766,
+   "source": "fitted to ATSB 7th-arc points in refs/search_facts.json (mean central angle from 0N 64.5E)",
+   "fitted_radius_deg": 43.940983932844766,
+   "fit_sd_deg": 0.016443050767363222,
+   "fit_max_dev_km": 3.5342044288829046,
+   "n_points": 26,
+   "fallback_vs_fit_km": 2.1144901923943418
+  },
+  "along_km_zero": "arc crossing of 32S, positive southward",
+  "across_sign": "+ away from satellite",
+  "foot_lat_range": [
+   -40.1344548289876,
+   -31.770923964742227
+  ],
+  "total_area_km2": 165591.9
+ },
+ "tiles": {
+  "zoom": 12,
+  "requested": 3005,
+  "grid_tiles": 2949,
+  "fetch_stats": {
+   "cached": 3005
+  },
+  "failures": [],
+  "grid_tiles_404_unimaged": 356,
+  "cells_with_no_tile_pixels": 0
+ },
+ "imaged": {
+  "total_imaged_area_km2": 107051.5,
+  "cells_c_ge_0p5": 4315,
+  "cells_c_gt_0": 4667,
+  "c_quantiles_p10_50_90": [
+   0.0,
+   1.0,
+   1.0
+  ]
+ },
+ "labels": {
+  "deeptow": {
+   "cells": 3644,
+   "area_km2": 89368.4,
+   "imaged_area_km2": 88675.5,
+   "mean_c": 0.992
+  },
+  "sas": {
+   "cells": 1651,
+   "area_km2": 42230.8,
+   "imaged_area_km2": 16750.5,
+   "mean_c": 0.398
+  },
+  "other_auv": {
+   "cells": 29,
+   "area_km2": 703.2,
+   "imaged_area_km2": 666.9,
+   "mean_c": 0.95
+  },
+  "unimaged": {
+   "cells": 1328,
+   "area_km2": 33289.5,
+   "imaged_area_km2": 958.5,
+   "mean_c": 0.029
+  }
+ },
+ "flags": {
+  "deeptow_label_but_c_lt_0p5": 1,
+  "sas_label_but_c_lt_0p5": 1008,
+  "c_gt_0_outside_all_outlines_(f<0.01)": 21,
+  "c_ge_0p5_outside_all_outlines": 6,
+  "imaged_area_outside_all_outlines_km2": 146.5,
+  "cells_with_outline_ge_0p5_and_c_lt_0p1": 901
+ },
+ "terrain": {
+  "cells_with_terrain": 4713,
+  "cells_without_terrain": 1939,
+  "no_terrain_note": "bathy strips cover 32-39S only (and finite strip width); cells outside get NaN",
+  "slope_med_deg_quantiles_p10_25_50_75_90": [
+   1.72,
+   2.3,
+   3.21,
+   4.61,
+   6.58
+  ],
+  "slope_med_hist_deg": {
+   "0-2": 802,
+   "2-5": 2947,
+   "5-10": 830,
+   "10-15": 105,
+   "15-25": 29,
+   "25-90": 0
+  },
+  "slope_p90_deg_median": 8.58,
+  "rough_m_quantiles_p10_50_90": [
+   1.86,
+   5.2,
+   10.32
+  ],
+  "depth_m_quantiles_p10_50_90": [
+   3540.0,
+   3972.0,
+   4405.0
+  ],
+  "by_label_median_slope": {
+   "deeptow": 3.05,
+   "sas": 3.34,
+   "other_auv": 2.34,
+   "unimaged": 3.95
+  },
+  "bathy_pixel_m_approx": "0.0022 deg lon x ~0.0018 deg lat (~200 m x ~200 m at 36S); metric spacing per row used"
+ },
+ "validation": {
+  "gap_38p4_38p9S_86p7_87p7E": {
+   "box": [
+    86.7,
+    -38.9,
+    87.7,
+    -38.4
+   ],
+   "tiles": 108,
+   "tiles_png": 108,
+   "tiles_404": 0,
+   "tiles_missing": 0,
+   "imaged_fraction": 1.0,
+   "grid_cells_with_centre_in_box": 200,
+   "grid_mean_c": 1.0,
+   "grid_labels": {
+    "deeptow": 174,
+    "sas": 0,
+    "other_auv": 26,
+    "unimaged": 0
+   }
+  },
+  "outside_search_30p25S_80p3E": {
+   "box": [
+    80.0,
+    -30.5,
+    80.6,
+    -30.0
+   ],
+   "tiles": 56,
+   "tiles_png": 0,
+   "tiles_404": 56,
+   "tiles_missing": 0,
+   "imaged_fraction": 0.0,
+   "grid_cells_with_centre_in_box": 0
+  },
+  "S34_35_lane_34p60S_92p98E": {
+   "box": [
+    92.93,
+    -34.65,
+    93.03,
+    -34.55
+   ],
+   "tiles": 4,
+   "tiles_png": 4,
+   "tiles_404": 0,
+   "tiles_missing": 0,
+   "imaged_fraction": 0.4258,
+   "grid_cells_with_centre_in_box": 4,
+   "grid_mean_c": 0.5186,
+   "grid_labels": {
+    "deeptow": 1,
+    "sas": 3,
+    "other_auv": 0,
+    "unimaged": 0
+   }
+  },
+  "S34_35_lane_point_0p02deg_box": {
+   "box": [
+    92.97,
+    -34.61,
+    92.99,
+    -34.59
+   ],
+   "tiles": 4,
+   "tiles_png": 4,
+   "tiles_404": 0,
+   "tiles_missing": 0,
+   "imaged_fraction": 0.0
+  },
+  "S34_35_lane_note": "blank lane is a NE-SW strip ~4-6 km wide between an isolated imaged swath on its NW side and fully imaged seabed to its SE; 0.1 deg box averages mix all three"
+ },
+ "runtime_s": 107.3
+}

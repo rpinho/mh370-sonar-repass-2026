@@ -7,4 +7,5 @@ SOCIAL EMBARGO: no X/social until Ricardo's green light.
   at n = 2. C3 not runnable (1 usable case); h = U(0.5, 1). Ranking prior-dependent (0 robust cells). Top-100 re-pass 0.043 vs same-area blanks 0.048.
 - Controls: C1 PASS; C2 FAIL; C3 FAIL (not runnable); C4, C5 descriptive.
 - Referee: blind clean-room Claude, R1 PASS, 15 non-fatal fixes applied.
+- Zenodo: 10.5281/zenodo.25210436 (concept 10.5281/zenodo.25210435). GitHub: https://github.com/rpinho/mh370-sonar-repass-2026
 - Not a search recommendation. No location claimed. Nobody contacted.

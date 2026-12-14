@@ -1,5 +1,7 @@
 # MH370: how well did the 2014–17 sonar search see wreck-like targets, and which searched ground deserves a second look?
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25210436.svg)](https://doi.org/10.5281/zenodo.25210436)
+
 The question: the 2014–17 seabed search imaged about 120,000 km² along the 7th arc and found no aircraft. It did find four shipwrecks. How
 good was the sonar at finding things on the seabed, would a high-speed-dive debris field have shown up, and if the aircraft is inside
 ground already searched, which cells are the best bets for a re-pass?
